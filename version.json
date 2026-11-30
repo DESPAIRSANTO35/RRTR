@@ -1,15 +1,15 @@
-{
-  "version": "1.8.1",
-  "notes": "Özel Crosshair (Nişangah) Stüdyosu, Kendi Crosshair'ını Oluşturma/Paylaşma ve Canlı Duyuru Panosu eklendi.",
-  "download_url": "https://raw.githubusercontent.com/DESPAIRSANTO35/RRTR/main/release/RRTR.exe",
-  "setup_url": "https://raw.githubusercontent.com/DESPAIRSANTO35/RRTR/main/release/RRTR_Kurulum.exe",
-  "announcement_badge": "CANLI DUYURU",
-  "announcement_title": "RRTR v1.8.1 — Özel Crosshair Stüdyosu Yayında!",
-  "announcement_text": "Sol menüdeki Özel Crosshair sekmesinden kendi nişangahınızı tasarlayabilir, Discord ve sosyal medya kanallarımıza katılabilirsiniz.",
-  "discord_url": "https://discord.gg/",
-  "youtube_url": "https://www.youtube.com/",
-  "kick_url": "https://kick.com/",
-  "website_url": "",
-  "next_server_url": "",
-  "mandatory": false
+﻿{
+    "version":  "1.8.1",
+    "notes":  "Özel Crosshair (Nişangah) Stüdyosu, Kendi Crosshair\u0027ını Oluşturma/Paylaşma ve Canlı Duyuru Panosu eklendi.",
+    "download_url":  "https://raw.githubusercontent.com/DESPAIRSANTO35/RRTR/main/release/RRTR.exe",
+    "setup_url":  "https://raw.githubusercontent.com/DESPAIRSANTO35/RRTR/main/release/RRTR_Kurulum.exe",
+    "announcement_badge":  "CANLI DUYURU",
+    "announcement_title":  "discord.gg/robruntr",
+    "announcement_text":  "discord.gg/robruntr",
+    "discord_url":  "https://discord.gg/robruntr",
+    "youtube_url":  "https://www.youtube.com/",
+    "kick_url":  "https://kick.com/",
+    "website_url":  "",
+    "next_server_url":  "",
+    "mandatory":  false
 }
